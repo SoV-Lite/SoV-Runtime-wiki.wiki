@@ -3,7 +3,6 @@
 ### Framework overview
 - [Project structure](Project-structure)
 - [Architecture overview](Architecture-overview)
- - [Acquisition Module](Acquisition-Module)
 
 ### Development
 - Building the application on [Windows](Building-on-Windows) or [Linux](Building-on-Linux)
