@@ -2,7 +2,8 @@
 
 ## Requirements
 * [CMake](https://cmake.org/) latest version
-* Latest graphics drivers. If you have hybrid graphics card installed please be sure that the core runs on the dedicated graphics card.
+* Latest graphics drivers
+  - If you have hybrid graphics card installed please be sure that the core runs on the dedicated graphics card.
 * [Visual Studio 2019 Community Eddition](https://visualstudio.microsoft.com/downloads/)
 
 ## Steps - CMake without library downloading
