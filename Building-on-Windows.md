@@ -10,10 +10,11 @@
 1. Open CMake
 2. Configure source and destination folders
 3. Select `Visual Studio` build tools
-4. Press Configure
+4. Press **Configure**
 5. Set the variable `LIBS_DIR` to a folder containing the dependencies downloaded with the script
-6. Configure
-7. Generate
+6. Press **Configure**
+7. Enable all desired application modules
+7. Press **Generate**
 8. Open the Project
 
  * **WARNING! CMake ```build folder``` and ```LIBS_DIR``` should not contain spaces**
